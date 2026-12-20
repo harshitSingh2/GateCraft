@@ -1,4 +1,4 @@
-# GateCraft (Lite) — Script Wars 2026
+# GateCraft (Lite): Script Wars 2026
 
 Interactive fixed-grid digital logic simulator built in pure vanilla HTML, CSS, and JavaScript with SVG wiring, double-buffered tick simulation, SR-Latch / Half Adder / Oscillator presets, and JSON import/export.
 
